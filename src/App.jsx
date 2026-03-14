@@ -25,7 +25,6 @@ import MenSingle from './stores/singles/MenSingle'
 import WatchSingle from './stores/singles/WatchSingle'
 import WomanSingle from './stores/singles/WomanSingle'
 import FridgeSingle from './stores/singles/FridgeSingle'
-import Footer from './stores/components/Footer'
 
 
 const App = () => {
@@ -53,7 +52,6 @@ const App = () => {
       <Route path='/woman/:id' element = {<WomanSingle />} />
       <Route path='/fridge/:id' element = {<FridgeSingle />} />
       </Routes>
-      <Footer />
     </div>
   )
 }
