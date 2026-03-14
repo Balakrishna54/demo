@@ -49,12 +49,12 @@ return (
 
             <Link to={`/mobiles/${item.id}`}>
                 <div className="pageImg">
-                    <img src={item.image} alt="" />
+                    <img src={item.image} alt={item.model} />
                 </div>
-            </Link>
                 <div className="proModel">
                     {item.company}, {item.model}
                 </div>
+            </Link>
             </div>
         )
     })}
